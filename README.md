@@ -2,7 +2,7 @@
 
 Landing page de apoio à disciplina de Circuitos Elétricos da EEL–USP. Os nove módulos seguem o índice da turma de 2026 e apresentam problemas de autoria própria. A proposta didática combina previsão, cálculo, simulação ou medição e discussão dos desvios.
 
-## Executar e editar
+## Quer fazer um igual? 
 
 1. Clone este repositório ou extraia o ZIP do projeto.
 2. Abra a pasta no VS Code.
