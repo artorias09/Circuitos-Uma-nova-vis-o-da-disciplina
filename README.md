@@ -23,14 +23,3 @@ git commit -m "content: atualiza laboratório de circuitos"
 git push origin main
 ```
 
-## Publicar no GitHub Pages
-
-Quando decidir publicar, abra **Settings → Pages → Build and deployment**. Selecione **Deploy from a branch**, configure **main** e **/(root)** e clique em **Save**. No GitHub Free, o repositório precisa ser público para usar Pages. Confira a implantação em **Actions** e abra a URL exibida em **Settings → Pages**.
-
-[Documentação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-Se o CSS ou o simulador falharem após o deploy, confira os caminhos relativos e o console do navegador. Para um 404, verifique a branch, a pasta e a presença de `index.html` na raiz.
-
-## Evolução didática
-
-A trilha pode receber roteiros de bancada com tabelas de previsão e medida, simuladores RL e RLC, atividades de fasores e exercícios de autoavaliação com feedback. O seminário já oferece um ponto de partida para um projeto com critérios de desempenho e validação experimental.
