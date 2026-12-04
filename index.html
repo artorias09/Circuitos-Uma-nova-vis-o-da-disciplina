@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuitos Elétricos | Aprendizagem prática</title>
+<meta name="description" content="Nove módulos de circuitos elétricos, exercícios aplicados e um laboratório virtual de resposta RC.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#inicio"><span aria-hidden="true">∿</span> Circuitos Elétricos</a>
+<nav aria-label="Navegação principal"><a href="#modulos">Módulos</a><a href="#laboratorio">Laboratório</a><a href="#seminario">Seminário</a></nav></div></header>
+<main id="inicio">
+<section class="hero"><div class="wrap hero-grid">
+<div><p class="label">EEL–USP / Material de apoio</p><h1>Circuitos<br>Elétricos<span>.</span></h1>
+<p class="intro">Por que a leitura de um sensor cai ao conectar uma carga? Da primeira medida no multímetro à análise em corrente alternada, aprenda a explicar o que acontece no circuito.</p>
+<div class="actions"><a class="button primary" href="#laboratorio">Abrir laboratório ↗</a><a class="button" href="#modulos">Explorar módulos ↓</a></div></div>
+<figure class="instrument">
+<figcaption><span>RESPOSTA AO DEGRAU</span><span>RC / 01</span></figcaption>
+<canvas id="hero-plot" width="640" height="330" role="img" aria-label="Curva de carga de um capacitor, que cresce rapidamente e se aproxima da tensão da fonte."></canvas>
+<p>V<sub>C</sub>(t) = V<sub>s</sub>(1 − e<sup>−t/RC</sup>)</p></figure>
+</div></section>
+<section class="wrap section" id="modulos">
+<p class="label">Trilha da disciplina</p><h2>Da teoria à bancada</h2>
+<p class="lead">Em cada problema, preveja o resultado, resolva o modelo e confira por simulação ou medição. Compare os valores e explique as diferenças usando unidades, tolerâncias e hipóteses do modelo.</p>
+<div class="cards">
+<article class="card"><p class="module">01</p><h3>Introdução à teoria de circuitos elétricos</h3><p class="application">Diagnostique a alimentação de um sensor.</p><p>Um resistor de 1 kΩ está ligado a uma fonte de 5 V. Estime tensão, corrente e potência. Confira as grandezas com voltímetro em paralelo e amperímetro em série.</p><details><summary>Conferir resolução</summary><p>A tensão no resistor é 5 V, a corrente é 5 mA e a potência é 25 mW.</p></details></article>
+<article class="card"><p class="module">02</p><h3>Leis fundamentais de circuitos</h3><p class="application">Projete um divisor de tensão.</p><p>Ligue 2 kΩ e 3 kΩ em série a uma fonte de 10 V. Calcule a corrente e as quedas de tensão. Confira a soma das quedas e a corrente no nó comum.</p><details><summary>Conferir resolução</summary><p>A corrente é 2 mA. As quedas são 4 V e 6 V. A soma é 10 V e a corrente que entra no nó é igual à que sai.</p></details></article>
+<article class="card"><p class="module">03</p><h3>Análise nodal e de malhas</h3><p class="application">Analise duas cargas em um circuito resistivo.</p><p>Uma fonte de 12 V alimenta um resistor de 2 kΩ até um nó. Duas cargas de 3 kΩ e 6 kΩ ligam o nó ao terra. Encontre a tensão do nó por análise nodal e verifique as correntes por malhas.</p><details><summary>Conferir resolução</summary><p>O paralelo vale 2 kΩ e o nó fica em 6 V. As correntes nas cargas são 2 mA e 1 mA. Com duas malhas adjacentes no sentido horário, passando pela fonte na primeira e pela carga de 6 kΩ na segunda, as correntes de malha são 3 mA e 1 mA.</p></details></article>
+<article class="card"><p class="module">04</p><h3>Teoremas e transformação de fontes</h3><p class="application">Modele um sensor visto pela carga.</p><p>Um divisor com dois resistores de 10 kΩ é alimentado por 5 V. Encontre os equivalentes de Thévenin e Norton no ponto médio em relação ao terra. Conecte uma carga de 10 kΩ.</p><details><summary>Conferir resolução</summary><p>Thévenin dá 2,5 V em série com 5 kΩ. Norton dá 0,5 mA em paralelo com 5 kΩ. A carga recebe cerca de 1,67 V.</p></details></article>
+<article class="card"><p class="module">05</p><h3>Capacitores e circuitos RC</h3><p class="application">Projete um atraso para um sinal.</p><p>Carregue um capacitor de 100 µF inicialmente descarregado com uma fonte de 5 V através de 10 kΩ. Preveja quando ele cruza 3 V e confira no laboratório virtual.</p><details><summary>Conferir resolução</summary><p>τ = 1 s. Para 3 V, t = −τ ln(1 − 3/5) ≈ 0,916 s.</p></details></article>
+<article class="card"><p class="module">06</p><h3>Indutores e circuitos RL</h3><p class="application">Investigue a subida da corrente em uma bobina.</p><p>Uma bobina ideal de 100 mH, com corrente inicial zero, fica em série com 100 Ω e recebe um degrau de 5 V. Calcule a corrente após 1 ms.</p><details><summary>Conferir resolução</summary><p>τ = L/R = 1 ms. A corrente final é 50 mA e, após 1 ms, a corrente é aproximadamente 31,6 mA.</p></details></article>
+<article class="card"><p class="module">07</p><h3>Circuitos RLC de segunda ordem</h3><p class="application">Investigue a oscilação após um degrau.</p><p>Em um RLC série ideal com L = 10 mH e C = 1 µF, compare resistências totais de 50 Ω, 200 Ω e 400 Ω. Simule a tensão no capacitor com condições iniciais nulas.</p><details><summary>Conferir resolução</summary><p>A resistência crítica é 2√(L/C) = 200 Ω. Os casos são subamortecido, criticamente amortecido e superamortecido, respectivamente.</p></details></article>
+<article class="card"><p class="module">08</p><h3>Senoides e fasores</h3><p class="application">Meça a defasagem de dois sinais.</p><p>Dois sinais senoidais de 1 kHz e 2 V de pico são medidos juntos. O segundo atrasa 250 µs. Escreva os fasores em RMS tomando o primeiro como referência.</p><details><summary>Conferir resolução</summary><p>O período vale 1 ms. O atraso de um quarto de período dá −90°. Os fasores são √2∠0° V e √2∠−90° V.</p></details></article>
+<article class="card"><p class="module">09</p><h3>Corrente alternada (CA)</h3><p class="application">Estime potência em uma carga indutiva.</p><p>Uma fonte senoidal de 10 V RMS a 1 kHz alimenta uma carga série com R = 60 Ω e reatância indutiva de 80 Ω. Calcule corrente, fator de potência e potência ativa.</p><details><summary>Conferir resolução</summary><p>A impedância tem módulo de 100 Ω. A corrente é 0,1 A RMS, o fator de potência é 0,6 atrasado e a potência ativa é 0,6 W.</p></details></article>
+</div></section>
+<section class="lab" id="laboratorio"><div class="wrap section">
+<p class="label">Laboratório virtual</p><h2>Quanto tempo leva para carregar?</h2>
+<p class="lead">Uma fonte ideal aplica um degrau a um resistor em série com um capacitor inicialmente descarregado. Antes de mexer nos controles, preveja o que acontece com o tempo de carga se você dobrar R.</p>
+<div class="lab-grid">
+<form class="controls" id="controls">
+<label for="resistance">Resistência <output id="r-value" for="resistance"></output></label><input id="resistance" type="range" min="1" max="100" value="10">
+<label for="capacitance">Capacitância <output id="c-value" for="capacitance"></output></label><input id="capacitance" type="range" min="10" max="1000" step="10" value="100">
+<label for="source">Tensão da fonte <output id="v-value" for="source"></output></label><input id="source" type="range" min="1" max="12" step="0.5" value="5">
+<button class="button" type="reset">Restaurar valores</button>
+</form>
+<figure class="instrument lab-plot"><figcaption><span>TENSÃO NO CAPACITOR</span><span>V × t</span></figcaption>
+<canvas id="rc-plot" width="640" height="330" role="img" aria-label="Resposta de carga de um circuito RC"></canvas>
+<div class="readings" aria-live="polite"><div>Constante de tempo <strong id="tau"></strong></div><div>Tensão em t = τ <strong id="at-tau"></strong></div><div>Tempo até 90% <strong id="t90"></strong></div></div>
+</figure></div>
+<details class="prediction"><summary>Conferir a previsão</summary><p>Dobrar R dobra τ e o tempo para atingir qualquer fração fixa da tensão final. Como o gráfico sempre mostra até 5τ, compare os tempos marcados no eixo horizontal.</p></details>
+<noscript><p>Ative o JavaScript para usar os controles e visualizar o gráfico.</p></noscript>
+</div></section>
+<section id="seminario" class="wrap section seminar"><p class="label">Seminário final</p><h2>Defenda uma solução com dados</h2>
+<p class="lead">Projete um filtro RC para suavizar leituras de um sensor. Defina uma meta para atenuar o ruído, escolha os componentes e compare a previsão do modelo com uma simulação ou medição.</p>
+<ol><li>Declare a frequência do sinal útil e a do ruído.</li><li>Mostre o esquema, a frequência de corte e os critérios de projeto.</li><li>Compare resultados em um gráfico e explique as diferenças.</li></ol>
+<p class="dates">Datas do índice da turma de 2026 · 30 de novembro e 7 de dezembro.</p></section>
+</main>
+<footer><div class="wrap bar"><p>Material de apoio à aprendizagem · Circuitos Elétricos · EEL–USP</p><a href="#inicio">Voltar ao início ↑</a></div></footer>
+</body></html>
