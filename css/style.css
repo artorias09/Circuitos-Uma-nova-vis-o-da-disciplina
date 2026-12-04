@@ -1,0 +1,70 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c161d;
+  --panel: #122129;
+  --line: #34474e;
+  --text: #edf5f1;
+  --muted: #b1c4c5;
+  --accent: #baf573;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover, summary:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.wrap { width: min(1120px, 90%); margin-inline: auto; }
+header, footer { border-block: 1px solid var(--line); }
+.bar, nav, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
+.bar { justify-content: space-between; padding-block: 1rem; }
+.brand { font-weight: 750; }
+.brand span { color: var(--accent); font-size: 1.4rem; margin-right: .35rem; }
+nav, footer { color: var(--muted); font-size: .9rem; }
+.hero {
+  background: radial-gradient(ellipse at 90% 18%, #243e35, transparent 65%),
+              repeating-linear-gradient(90deg, transparent 0 39px, #ffffff07 39px 40px);
+  border-bottom: 1px solid var(--line);
+}
+.hero-grid, .lab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
+.hero-grid { padding-block: clamp(3rem, 8vw, 7rem); }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.1; }
+h1 { font-size: clamp(3.5rem, 8vw, 7rem); letter-spacing: -.085em; }
+h1 span, .label, .module { color: var(--accent); }
+h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); letter-spacing: -.055em; }
+h3 { font-size: 1.35rem; letter-spacing: -.025em; }
+.label, .module, figcaption { font: .8rem/1.4 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.label { margin-bottom: .85rem; }
+.intro, .lead { color: var(--muted); margin-block: 1.25rem; max-width: 66ch; }
+.button { display: inline-block; padding: .62rem 1rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--panel); color: var(--text); font: inherit; font-weight: 650; cursor: pointer; }
+.button:hover { border-color: var(--accent); color: var(--accent); }
+.primary { background: var(--accent); border-color: var(--accent); color: #162710; }
+.primary:hover { background: #d4ff9e; color: #162710; }
+.instrument { background: #0d1b20; border: 1px solid var(--line); padding: clamp(.65rem, 2vw, 1.5rem); border-radius: .65rem; min-width: 0; }
+figcaption { display: flex; justify-content: space-between; gap: .5rem; color: var(--accent); margin-bottom: .7rem; }
+.instrument > p { font-family: ui-monospace, monospace; color: var(--muted); }
+canvas { display: block; width: 100%; height: auto; }
+.section { padding-block: clamp(2.6rem, 6vw, 5rem); }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+.card { display: flex; flex-direction: column; gap: .75rem; background: var(--panel); border: 1px solid var(--line); border-radius: .5rem; padding: 1.2rem; }
+.card p:not(.module):not(.application), details p, .dates { color: var(--muted); }
+.application { font-weight: 650; }
+.card details { margin-top: auto; }
+details { border-top: 1px solid var(--line); padding-top: .7rem; }
+details p { padding-top: .5rem; }
+summary { color: var(--accent); cursor: pointer; }
+.lab { background: #122327; border-block: 1px solid var(--line); }
+.lab-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.controls { display: grid; gap: .75rem; }
+.controls label { display: flex; justify-content: space-between; gap: .5rem; }
+output, .readings strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; margin: 0 0 .8rem; accent-color: var(--accent); }
+.readings { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; color: var(--muted); font-size: .85rem; }
+.readings strong { display: block; font-size: 1.1rem; }
+.prediction { margin-top: 1.25rem; }
+.seminar ol { padding-left: 1.4rem; }
+@media (max-width: 840px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) {
+  .hero-grid, .lab-grid, .cards { grid-template-columns: 1fr; }
+  .bar { gap: .45rem 1rem; }
+  nav { gap: .4rem 1rem; }
+}
